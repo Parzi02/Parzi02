@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Sohan Kumar Mondal
 
-<!--
-**Parzi02/Parzi02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Developer | MCA Student
+🚀 Passionate about Backend Development, Cloud Computing, and Software Engineering
 
-Here are some ideas to get you started:
+### Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Java • Python • JavaScript • PHP
+* FastAPI • Node.js • React • Flutter
+* PostgreSQL • MySQL • MongoDB • Firebase
+* AWS • Azure • Docker • Git
+
+### Featured Projects
+
+* 📦 Multi-Inventory & Billing System
+* 🎤 AI Powered Personal Voice Assistant
+* 💰 BidProHub
+
+### Currently Learning
+
+* Spring Boot
+* Microservices
+* System Design
+* Cloud Architecture
+
+📫 **Email:** [sohan02mondal@gmail.com](mailto:sohan02mondal@gmail.com)
+💼 **LinkedIn:** linkedin.com/in/sohan-mondal-02jul03
+
+*"Building scalable software solutions and continuously learning new technologies."* 🚀
